@@ -3,6 +3,7 @@
 
 //bfs相当于特殊的dijkstra算法，每次选最小就相当于选queue的队头（因为边权都是1，都是最小）
 //所以bfs里面的queue相当于是dijkstra里的priority_queue
+//代码主要区别：dijkstra出队时vis，bfs入队时vis。其他都差不多
 
 //求最短路和对应的路径
 const int N =1005;

@@ -24,6 +24,7 @@ void bfs()
             //这里的if也可以用很多个continue替代
             if(x>=0 && x<n && y>=0 && y<m && g[x][y]==0 && d[x][y]==-1)//能不能走+判重
             {
+                //出队时vis！！！！！！！！！！！！！！
                 d[x][y]=d[t.first][t.second]+1;
                 q.push({x,y});
             }

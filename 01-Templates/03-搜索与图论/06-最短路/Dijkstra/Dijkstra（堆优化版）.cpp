@@ -12,7 +12,7 @@ void add(int a,int b,int c)
     e[idx]=b;w[idx]=c;ne[idx]=h[a];h[a]=idx++;
 }
 
-bool vis[N];
+bool vis[N];//用于标记节点i的最短距离是否已经确定，若已确定，则再次出堆时直接跳过，避免重复处理。
 int dis[N];
 int dijkstra()
 {
@@ -29,6 +29,7 @@ int dijkstra()
 
         int ver=t.second;//pq.first在代码中用不到,但是是用来形成小根堆的
 
+        //入队时vis！！！！！！！！！！！！
         if(vis[ver]) continue;
         vis[ver]=true;
 

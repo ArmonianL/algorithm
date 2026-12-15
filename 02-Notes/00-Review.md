@@ -1,14 +1,12 @@
 # P1
-https://www.acwing.com/problem/content/102/
-https://www.acwing.com/problem/content/1108/
-https://atcoder.jp/contests/abc485/tasks/abc485_c
-https://atcoder.jp/contests/abc485/tasks/abc485_d
-https://atcoder.jp/contests/abc485/tasks/abc485_e
+https://www.acwing.com/problem/content/180/
+https://www.acwing.com/problem/content/1120/
+https://www.acwing.com/problem/content/167/
+https://www.acwing.com/problem/content/168/
+https://www.acwing.com/problem/content/172/
+https://www.acwing.com/problem/content/description/173/
+https://www.acwing.com/problem/content/182/
 
 # P2
-https://atcoder.jp/contests/abc461/tasks/abc461_d
-https://www.luogu.com.cn/problem/P1115?utm_source=chatgpt.com
-https://www.acwing.com/problem/content/104/
-
 
 

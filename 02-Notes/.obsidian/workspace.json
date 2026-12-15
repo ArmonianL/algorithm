@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "cabe25a93a6081cd",
+        "id": "211058f0e9c4f4c4",
         "type": "tabs",
         "children": [
           {
-            "id": "276a889184174a58",
+            "id": "730b5b284b66e341",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00-Review.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "00-Review"
             }
           }
         ]
@@ -51,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "子段",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -184,18 +188,24 @@
       "bases:新建数据库": false
     }
   },
-  "active": "276a889184174a58",
+  "active": "730b5b284b66e341",
   "lastOpenFiles": [
-    "algorithms/03-搜索与图论/02-BFS/BFS.md",
+    "cpp/语法，运行.md",
+    "未命名.md",
     "00-Review.md",
     "01-README.md",
-    "未命名.md",
-    "BFS 的状态扩展与状态压缩.md",
+    "algorithms/03-搜索与图论/01-DFS/DFS.md",
+    "thinking/利用变量间的制约关系降维.md",
+    "algorithms/01-基础算法/02-二分/二分.md",
+    "cpp/实现细节.md",
+    "algorithms/01-基础算法/05-双指针/双指针.md",
+    "algorithms/02-数据结构/02-双链表/双链表.md",
     "thinking/用维护代替重复计算.md",
+    "algorithms/03-搜索与图论/02-BFS/BFS.md",
+    "BFS 的状态扩展与状态压缩.md",
     "00-Home.md",
     "algorithms/02-数据结构/09-并查集/带权并查集.md",
     "thinking/不同维度的支配关系.md",
-    "algorithms/01-基础算法/02-二分/二分.md",
     "thinking/相邻状态递推.md",
     "thinking/双向拆分.md",
     "thinking/寻找一个操作中两个变量的组合关系.md",
@@ -204,14 +214,8 @@
     "thinking/贡献法.md",
     "thinking/邻接矩阵和距离矩阵.md",
     "thinking/随时间统一增长的值，可以把“时间”从状态中拆掉.md",
-    "algorithms/01-基础算法/05-双指针/双指针.md",
     "algorithms/03-搜索与图论/06-最短路/Bellman-Ford/Bellman-Ford.md",
     "algorithms/03-搜索与图论/04-树与图的广度优先遍历/树与图的广度优先遍历.md",
-    "algorithms/03-搜索与图论/01-DFS/DFS.md",
-    "algorithms/03-搜索与图论/08-二分图/二分图.md",
-    "algorithms/03-搜索与图论/07-最小生成树/最小生成树.md",
-    "algorithms/03-搜索与图论/06-最短路/最短路.md",
-    "cpp/语法，运行.md",
     "cpp/stl.pdf",
     "algorithms/01-基础算法/09-递推与递归",
     "algorithms/05-动态规划/01-背包问题/完全背包",
